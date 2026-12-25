@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 28
+  productGUID: b4b160dfa39c48d3a30274c8fa6d96c3
+  AndroidProfiler: 0
+  defaultScreenOrientation: 4
+  targetDevice: 2
+  useOnDemandResources: 0
+  companyName: BookCurlSample
+  productName: Unity Book Curl Sample
+  applicationIdentifier:
+    Standalone: com.bookcurl.sample
+    Android: com.bookcurl.sample
+  bundleVersion: 1.0.0
+  AndroidBundleVersionCode: 1
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 800
+  defaultIsNativeResolution: 0
+  fullscreenMode: 3
+  resizableWindow: 1
+  runInBackground: 1
+  m_ActiveColorSpace: 0
+  usePlayerLog: 1
+  activeInputHandler: 0
+  allowFullscreenSwitch: 1
+  stripEngineCode: 0
+  enableHWStatistics: 0
